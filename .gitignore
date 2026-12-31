@@ -1,0 +1,8 @@
+# Nota de inversão: index.html é o código fonte e fica versionado no camara-pap (antes não estava); ignora apenas segredos, .vercel, dependências e logs.
+.env
+.env.*
+!.env.example
+.vercel
+node_modules/
+data/
+*.log
