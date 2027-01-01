@@ -96,6 +96,13 @@ Se preferires com git normal: `git clone https://github.com/filipepereira411/cam
 
 Houve uma inversão: antes constava que `index.html` **não** ia no `camara-pap` e que `filipesyncs.vercel.app` era independente. Está agora ao contrário — **o `index.html` único é o código fonte e vai no `camara-pap` (GitHub)**, e **`filipesyncs.vercel.app` faz parte da PAP (Site 12)**. O `.gitignore` mantém `.vercel` e segredos fora, sem ignorar o `index.html`.
 
+## Assistente virtual: de Dayton para Filipe (01/01/2027)
+
+- O conceito de **PC interativo com quem se fala** vem do **Dayton** (canal **Broken Arcade Machine**, também ligado a *Talking John Dog*), registado no `README.md` de `filipepereira411/Filipe-On-PC`.
+- **Aqui o personagem passa de Dayton para Filipe** — por isso **https://filipe-onpc.vercel.app/** (repo `filipepereira411/Filipe-On-PC`, HEAD `218ebef`). Modos: **🔶 Simulação**, **🟢 Modo real**, **▶ CMD (real)** e **outros modos (direção ao real)** (Normal, Gatinho, Feliz, A dormir, Gato, Simples).
+- **Comandos reais sem servidor externo:** `server-integrado.js` (Node puro, sem dependências) descarregável do próprio site + `Arrancar-Filipe.cmd` em 1 clique; ligação automática em `127.0.0.1:3011`. Espelhos: `filipeonpc.vercel.app`, `filipeogato.vercel.app`.
+- O `backuper.html` inclui `katyj98.vercel.app` (YouTuber), `pc1-html` (Gest My PC), `Filipe-On-PC` e o mapa «de Dayton para Filipe».
+
 ## Regra de ouro
 
 `index.html` = `filipecams.html` = código-fonte = **`filipecams.vercel.app` exclusivamente** (33339 B, `F47BD607…`). Se alterares essa fonte, atualiza `PAP\index.html`, `PAP\filipecams.html`, `cenas-do-opencode`, os 2 repos GitHub (`camara-pap` e `cenas-do-opencode`) e o projeto Vercel `filipecams` no mesmo momento. A versão «Estúdio & Galeria» (10163 B) fica preservada em `index-estudio-galeria-anterior.html` e nos projetos `filipecams-2`, `filipecams-3` e `filipesyncs`.
